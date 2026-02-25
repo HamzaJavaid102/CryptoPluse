@@ -52,7 +52,7 @@ This project demonstrates senior-level iOS development patterns, including robus
 
 <img width="240" height="522" src="https://github.com/user-attachments/assets/79070f1a-dc10-4024-a1be-8c4292d6e606">
 
-<img width="240" height="522" src="https://github.com/user-attachments/assets/5e049277-5211-44ce-8537-0c63d6e814">
+<img width="240" height="522" src="https://github.com/user-attachments/assets/174cb3ce-2328-462a-b8ef-c925fa113322" />
 
 <img width="240" height="522" src="https://github.com/user-attachments/assets/4d2af2c4-d56e-48e9-8eac-8aa39cc27f05">
 
@@ -77,4 +77,4 @@ This project demonstrates senior-level iOS development patterns, including robus
 Clone repository
 
 ```bash
-git clone https://github.com/your-username/CryptoPulse.git
+git clone https://github.com/HamzaJavaid102/CryptoPulse.git
