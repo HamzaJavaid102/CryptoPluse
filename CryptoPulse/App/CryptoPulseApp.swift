@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct CryptoPulseApp: App {
+    @AppStorage("isDarkMode") private var isDarkMode = true
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabView()
+                .preferredColorScheme(isDarkMode ? .dark : .light)
         }
     }
 }
